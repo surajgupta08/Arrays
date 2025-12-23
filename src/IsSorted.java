@@ -1,0 +1,21 @@
+public class IsSorted {
+    public static void main(String[] args) {
+        int[] arr = {1,3,7,9,13};
+        System.out.println(sorted(arr,0));
+    }
+//    Using Recursion
+    static boolean sorted(int[] arr,int index){
+        if(index == arr.length - 1){
+            return true;
+        }
+        return (arr[index] < arr[index + 1])&& sorted(arr,index+1);
+    }
+//    static boolean isSorted(int[] arr){
+//        for (int i = 0; i < arr.length-1; i++) {
+//            if(arr[i] > arr[i+1]){
+//                return false;
+//            }
+//        }
+//        return true;
+//    }
+}
